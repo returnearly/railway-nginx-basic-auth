@@ -5,6 +5,9 @@ events {
 }
 
 http {
+
+  client_max_body_size 1G;
+
   server {
     listen ${PORT};
     server_name _;
